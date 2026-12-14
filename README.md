@@ -144,7 +144,7 @@ Each project ships with a **live walkthrough** (futurist dark page, hosted on Gi
 <!--START_SECTION:github-pulse-->
 ### 📡 GitHub Pulse
 
-Adaptive section generated from GitHub repo metadata. Last update: `2026-12-13 01:14 UTC`.
+Adaptive section generated from GitHub repo metadata. Last update: `2026-12-14 01:02 UTC`.
 
 * Public/source repos tracked: **11**
 * Detected languages: **16**
@@ -193,8 +193,8 @@ Ranked by recent activity, repo completeness, homepage/walkthrough presence, top
 
 * **[papo-studio](https://github.com/Ucazin/papo-studio)** · [walkthrough](https://ucazin.github.io/papo-studio/) — Papo Studio: privacy policy and terms of use `HTML` · ⭐ 0 · updated `2026-10-14`
 * **[ucazin.github.io](https://github.com/Ucazin/ucazin.github.io)** — Personal projects of Ucazin `HTML` · ⭐ 0 · updated `2026-11-10`
-* **[voxa](https://github.com/Ucazin/voxa)** — No description yet. `Python` · ⭐ 0 · updated `2026-09-28`
 * **[portfolio-hub](https://github.com/Ucazin/portfolio-hub)** — Repositorio de projetos academicos e pessoais - Ciencia de Dados e Machine Learning - CEUB `HTML` · ⭐ 0 · updated `2026-06-21`
+* **[voxa](https://github.com/Ucazin/voxa)** — No description yet. `Python` · ⭐ 0 · updated `2026-09-28`
 * **[ouvdf-analise-exploratoria](https://github.com/Ucazin/ouvdf-analise-exploratoria)** — Análise exploratória de 2,15 milhões de manifestações da Ouvidoria do DF (OUV-DF, 2016–2025) — Projeto Final de Introdução à Ciência de Dados (CEUB). `HTML` · ⭐ 0 · updated `2026-06-25`
 * **[ednarzinho](https://github.com/Ucazin/ednarzinho)** — Biblioteca Python didatica de matrizes: determinante, inversa e geracao de notebook .ipynb. pip install ednarzinho `Python` · ⭐ 0 · updated `2026-05-26`
 
